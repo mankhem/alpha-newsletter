@@ -1,123 +1,137 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T11:09:21.612Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T11:55:10.903Z",
   "tickers": {
     "/ES": {
       "emoji": "📊",
-      "commentary": "as key pivot this morning this supply we turn into demand we can go to 7427 and then we see, cant hold this 7322  we go to 7232",
+      "commentary": "holding this key pivot and trading around the mean lets see we go to 7427 and reclaim it",
       "conviction": 0,
       "pivot": "7322-7363",
       "supply": "7427 7490 7558",
       "demand": "7232 7144.75 7043-6982",
       "flow": []
     },
-    "AAPL": {
-      "emoji": "🍏",
-      "commentary": "still inside a tight squeeze, breaks this supply zone we make new ATH and then we see , cant hold pivot we go to 351 demand zone ",
-      "conviction": 1,
-      "pivot": "355.38",
-      "supply": "359.50-360.83",
-      "demand": "351.73-351.43",
-      "flow": []
-    },
     "AMD": {
       "emoji": "🧠",
-      "commentary": "trading at the 200ema/sma,  breaks and holds this pivot we go higher to 455-463 and then we, see  ",
-      "conviction": 0,
+      "commentary": "trading at the 200ema/sma,  breaks and holds this pivot we go higher to 455-463 and then we see if we can break this tight squeeze ",
+      "conviction": 3,
       "pivot": "437-440",
       "supply": "455-463 478",
       "demand": "424-418.76",
-      "flow": []
+      "flow": [
+        "🐋 $8.6M PUT flow yesterday · $427.5P exp 11/30",
+        "⚡ 1 golden sweep yesterday",
+        "🎯 80 unusual flows yesterday",
+        "📉 81% bearish premium flow"
+      ]
     },
     "AMZN": {
       "emoji": "📦",
-      "commentary": "been holding well above all emas here holds pivot and breaks this supply zone we go to 262 supply zone ",
+      "commentary": "nice held and made a move from liquidity, lets see we break this 263 and go higher ",
       "conviction": 1,
-      "pivot": "253.56",
-      "supply": "258.60-259.49 262.80-263.69",
+      "pivot": "258-259.49",
+      "supply": "262-263.69 267",
       "demand": "253.56",
-      "flow": []
-    },
-    "CRWD": {
-      "emoji": "🛡️",
-      "commentary": "holds the pivot and breaks and holds the 225 we got o 227-229. supply zone then 233 ",
-      "conviction": 0,
-      "pivot": "219.18",
-      "supply": "225.51 227.50-229.08 233.88",
-      "demand": "216.25-213.28",
-      "flow": []
+      "flow": [
+        "🐋 $1.6M CALL flow yesterday · $257.5C exp 11/30",
+        "⚡ 1 golden sweep yesterday",
+        "🎯 79 unusual flows yesterday",
+        "📈 74% bullish premium flow"
+      ]
     },
     "GOOGL": {
       "emoji": "🔎",
-      "commentary": "holds this pivot we go to 283 then 287, cant hold pivot we go to 272.11",
+      "commentary": "nice move we caught yesterday , this morning breaks the pivot we go to 302 then 305 supply zone, and a massive gap to fill above it ",
       "conviction": 0,
-      "pivot": "276.92-278.20",
-      "supply": "283.57 287.57 296.49",
-      "demand": "272.11 267.67",
-      "flow": []
+      "pivot": "296.49",
+      "supply": "302.56 304.97-305.63",
+      "demand": "287.57 283.57",
+      "flow": [
+        "🐋 $5.4M CALL flow yesterday · $292.5C exp 11/30",
+        "⚡ 1 golden sweep yesterday",
+        "🎯 33 unusual flows yesterday",
+        "📈 82% bullish premium flow"
+      ]
+    },
+    "HOOD": {
+      "emoji": "🏹",
+      "commentary": "came with news for weekend trading and gapping up from that news, holds this pivot 74.25 we go to 78-79 supply zone ",
+      "conviction": 3,
+      "pivot": "73.18-74.25",
+      "supply": "78.98-79.49",
+      "demand": "69.93",
+      "flow": [
+        "🐋 $15.7M PUT flow yesterday · $68P exp 12/18",
+        "⚡ 2 golden sweeps yesterday",
+        "🎯 7 unusual flows yesterday",
+        "📉 85% bearish premium flow"
+      ]
     },
     "META": {
       "emoji": "📱",
-      "commentary": "at liquidity here if we can break and hold pivot we go to 647 and then we see ",
-      "conviction": 0,
+      "commentary": "inside a tight squeeze here breaks and holds yesterdays hod we can fly out on this name, I Believe you can FLY , I believe you can touch the SKY (lol) ",
+      "conviction": 3,
       "pivot": "633.27-636.62",
       "supply": "638.56 647.69",
       "demand": " 624.80 619.42",
-      "flow": []
+      "flow": [
+        "🐋 $3.6M CALL flow yesterday · $670C exp 12/4",
+        "⚡ 1 golden sweep yesterday",
+        "🎯 61 unusual flows yesterday"
+      ]
     },
     "MU": {
       "emoji": "💾",
-      "commentary": "holds this pivot and breaks this supply zone we going to 738 then 770 ",
+      "commentary": "i like this name the way shes holding, holds this pivot we go higher we reclaim the 738.47 this can move higher to 770 then 804",
       "conviction": 1,
-      "pivot": "652.21",
-      "supply": "689.-706 738 770",
-      "demand": "605-585",
-      "flow": []
+      "pivot": "689-706",
+      "supply": "738.47 770 804-818",
+      "demand": "652.21",
+      "flow": [
+        "🐋 $101.1M CALL flow yesterday · $700C exp 11/30",
+        "⚡ 13 golden sweeps yesterday",
+        "🎯 215 unusual flows yesterday",
+        "📈 67% bullish premium flow"
+      ]
     },
     "NVDA": {
       "emoji": "🖥️",
-      "commentary": "trading at a key level 152.89 can reclaim this we go to 164 and before we know could be 200 , cant reclaim pivot we go to 143-140 demand zone ",
+      "commentary": "NVDA NVDA , how many times i have say this is buy zone and stop thinking everything else, just understand price action and where she is, this morning small pop. lets see pivot holds and goes higher, if you wanted to buy at 200 + why not at 152.89 then?",
       "conviction": 0,
       "pivot": "152.89",
       "supply": "164.27 169-171",
       "demand": "143-140",
-      "flow": []
-    },
-    "PLTR": {
-      "emoji": "🔭",
-      "commentary": "holds this demand we can squeeze higher to 177 and then we see ",
-      "conviction": 0,
-      "pivot": "",
-      "supply": "177.88 180.18-182.44 ",
-      "demand": "172.41-169.42",
-      "flow": []
-    },
-    "SMH": {
-      "emoji": "💻",
-      "commentary": "holds this i like Semis then, i dont trade the SMH but i use the levels to understand the strength on the Semis",
-      "conviction": 0,
-      "pivot": "445.59-441.54 ",
-      "supply": "462 483",
-      "demand": "427",
-      "flow": []
+      "flow": [
+        "🐋 $43.0M PUT flow yesterday · $150P exp 11/30",
+        "⚡ 3 golden sweeps yesterday",
+        "🎯 727 unusual flows yesterday"
+      ]
     },
     "TSLA": {
       "emoji": "⚡",
-      "commentary": "holding so well. and gapping up this  morning , holds above pivot we can squeeze to 414 then 420 ish ",
+      "commentary": "holding above 400 is bullish, we break pivot and hold we going to 420 then 432",
       "conviction": 3,
-      "pivot": "404-406.59",
-      "supply": "410.85 414.50 420",
-      "demand": "394",
-      "flow": []
+      "pivot": "414.50",
+      "supply": "420 432",
+      "demand": "406-404.40 394",
+      "flow": [
+        "🐋 $5.7M CALL flow yesterday · $415C exp 11/30",
+        "⚡ 2 golden sweeps yesterday",
+        "🎯 190 unusual flows yesterday",
+        "📈 69% bullish premium flow"
+      ]
     },
     "VIX": {
       "emoji": "📊",
-      "commentary": "at key pivot, gives up the pivot and goes lower market will squeeze higher, we bounce here and go to 27.43 market will pull back., keep it simple ",
+      "commentary": "IS THE CHAMPION OF LEVELS,  LOOK AT THE LEVELS I PROVIDE UNDERSTAND IT AND SEE HOW THE MARKET REACTS TO IT, ",
       "conviction": 0,
       "pivot": "23.33",
       "supply": "27.43",
       "demand": "18.67",
-      "flow": []
+      "flow": [
+        "🐋 $3.0M CALL flow yesterday · $22C exp 12/16",
+        "🎯 299 unusual flows yesterday"
+      ]
     }
   }
 }
