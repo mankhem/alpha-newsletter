@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T11:11:28.937Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T12:11:56.795Z",
   "tickers": {
     "/ES": {
       "emoji": "📊",
-      "commentary": "trading below the mean, this morning we hold pivot we need to reclaim the 7322-7363 and then we see, cant hold pivot we to to 7232 demand zone ",
-      "conviction": 3,
+      "commentary": "came to demand and held yesterday we reclaim the pivot we go to supply zone",
+      "conviction": 0,
       "pivot": "7278.25",
       "supply": "7322-7363 7427-7438",
       "demand": "7232 7114.75",
@@ -13,7 +13,7 @@
     },
     "AAPL": {
       "emoji": "🍏",
-      "commentary": "can reclaim pivot we go quick to 351 supply zone, ",
+      "commentary": "at key pivot holds we go back to supply zone, cant reclaim pivot and rejects we go back to 345 demand zone",
       "conviction": 0,
       "pivot": "348.15",
       "supply": "351.43-351.73",
@@ -22,7 +22,7 @@
     },
     "AMD": {
       "emoji": "🧠",
-      "commentary": "trading at the 200ema/sma, cant hold pivot we go lower , holds pivot we go to 455-463 supply zone ",
+      "commentary": "holds this pivot we go to 455 supply zone , cant hold pivot we go back to 424 demand zone ",
       "conviction": 0,
       "pivot": "437-440",
       "supply": "455-463 478",
@@ -31,20 +31,11 @@
     },
     "AMZN": {
       "emoji": "📦",
-      "commentary": "holds the pivot we can push to 258-259 supply zone, cant hold pivot we go lower demand zone ",
+      "commentary": "inside a tight squeeze, breaks this258 supply zone she can fly ",
       "conviction": 1,
       "pivot": "253.56",
       "supply": "258.60-259.49",
       "demand": "250.18 248.60 ",
-      "flow": []
-    },
-    "CRWD": {
-      "emoji": "🛡️",
-      "commentary": "has been champ , breaks and holds this pivot we go to 286.99 Ath and then we see, if comes back to 263 demand and holds can be a long",
-      "conviction": 1,
-      "pivot": "273.54-276.39",
-      "supply": "286.99",
-      "demand": "263.87-261.62 ",
       "flow": []
     },
     "GOOGL": {
@@ -56,22 +47,13 @@
       "demand": "283.57 278.20-276.92",
       "flow": []
     },
-    "IWM": {
-      "emoji": "📊",
-      "commentary": "is holding well, holds the pivot i like some short term swings on this, very tight squeeze breaks and holds this can fly out ",
-      "conviction": 3,
-      "pivot": "274.52-275.45",
-      "supply": "278.25-279.14 283.57-284.63",
-      "demand": "270.63-269.88",
-      "flow": []
-    },
     "META": {
       "emoji": "📱",
-      "commentary": "at the mean holds pivot we go to supply zone and see we break it ",
+      "commentary": "made a nice move yesterday lets see we have day 2 on her ",
       "conviction": 0,
-      "pivot": "624.80",
-      "supply": "633.27-263.62 647.69",
-      "demand": "619.42 609-609.74",
+      "pivot": "647.69",
+      "supply": "664.24 679.50",
+      "demand": "636.62-633.27",
       "flow": []
     },
     "NVDA": {
@@ -83,22 +65,13 @@
       "demand": "126.86-124.50",
       "flow": []
     },
-    "PLTR": {
-      "emoji": "🔭",
-      "commentary": "holding well, above the mean, breaks and holds pivot we go to 180 supply zone ",
-      "conviction": 2,
-      "pivot": "177.88",
-      "supply": "180.18-182.44 184.45",
-      "demand": "172.41-169.42",
-      "flow": []
-    },
     "TSLA": {
       "emoji": "⚡",
-      "commentary": "can reclaim pivot we go to 420 then 430 , if we dont hold this 404 demand we got o 394 ish ",
+      "commentary": "back at the key levels, holds pivot we can push to 364 ish, cant hold pivot we go got 352 demand zone ",
       "conviction": 3,
-      "pivot": "410.85",
-      "supply": "414.50 420 430",
-      "demand": "406-404 394.98 ",
+      "pivot": "355.75",
+      "supply": "363-364 368",
+      "demand": "352-349",
       "flow": []
     },
     "VIX": {
