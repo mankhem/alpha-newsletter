@@ -1,7 +1,16 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T12:48:21.940Z",
+  "generatedAt": "2026-12-10T12:49:09.284Z",
   "tickers": {
+    "AVGO": {
+      "emoji": "⚡",
+      "commentary": "had its earnings yesterday and was good, this morning holds pivot we push to 328.58 and see we break and hold it ",
+      "conviction": 0,
+      "pivot": "320.23",
+      "supply": "328.58 342.33",
+      "demand": "307.20",
+      "flow": []
+    },
     "SPCX": {
       "emoji": "🔥",
       "commentary": "been holding very well, breaks yesterdays hod and 140.66 we  can squeeze it out ",
